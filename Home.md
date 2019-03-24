@@ -1,5 +1,6 @@
 Advice for fixing the watcher.
 
+```
 @joepie91 colwem: but yeah, the reason I recommend bhttp is because it also tends to take a lot of time and effort debugging issues in hand-rolled http code, so if there's no specific reason to be using the `http` API, it saves everybody involved a lot of time to just use a higher-level library
 [18:03] @joepie91 and to replace the code that is causing issues
 [18:03] colwem Alright thank you very much.
@@ -26,3 +27,5 @@ Advice for fixing the watcher.
 @joepie91 actually, there are ndjson stream parsers on npm too
 [18:11] @joepie91 colwem: so, try `bhttp` with {stream: true} + a module off npm for ndjson stream parsing
 [18:11] @joepie91 and you should get a neat stream of JSON objects
+@joepie91 searching for 'stream chunk' or 'stream batch' should probably get you some options
+```
